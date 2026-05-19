@@ -1,0 +1,20 @@
+{% extends 'base.html' %} {% block title %} {{ blog.title }} {% endblock title
+%} {% block content %}
+
+<div class="card">
+  <div class="card-body">
+    <h1>{{ blog.title }}</h1>
+
+    <p class="text-muted">Author: {{ author.name }}</p>
+
+    <p class="text-muted">
+      Created: {{ blog.date_created.strftime('%d %b %Y') }}
+    </p>
+
+    <hr />
+
+    <p>{{ blog.content }}</p>
+  </div>
+</div>
+
+{% endblock content %}
